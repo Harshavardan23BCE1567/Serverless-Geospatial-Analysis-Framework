@@ -1,0 +1,288 @@
+{
+  "version": "38.0.1",
+  "artifacts": {
+    "SgafStack.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "SgafStack.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "SgafStack": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://841722555450/us-east-1",
+      "properties": {
+        "templateFile": "SgafStack.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": false,
+        "notificationArns": [],
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::841722555450:role/cdk-hnb659fds-deploy-role-841722555450-us-east-1",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::841722555450:role/cdk-hnb659fds-cfn-exec-role-841722555450-us-east-1",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-841722555450-us-east-1/c8ebc59992adb02daebe7f4bf9241c0851649920375fab77037c50a98e9c93a4.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "SgafStack.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::841722555450:role/cdk-hnb659fds-lookup-role-841722555450-us-east-1",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "SgafStack.assets"
+      ],
+      "metadata": {
+        "/SgafStack/InputBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "InputBucket3BF8630A"
+          }
+        ],
+        "/SgafStack/InputBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "InputBucketPolicy84EF9809"
+          }
+        ],
+        "/SgafStack/InputBucket/Notifications/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "InputBucketNotificationsA82F925B"
+          }
+        ],
+        "/SgafStack/InputBucket/AllowBucketNotificationsToSgafStackIngestFn2F5A86DF": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "InputBucketAllowBucketNotificationsToSgafStackIngestFn2F5A86DF6C262EE9"
+          }
+        ],
+        "/SgafStack/OutputBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "OutputBucket7114EB27"
+          }
+        ],
+        "/SgafStack/OutputBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "OutputBucketPolicyAE009DDC"
+          }
+        ],
+        "/SgafStack/ProcessFn/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ProcessFnServiceRole9B4AF8F1"
+          }
+        ],
+        "/SgafStack/ProcessFn/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ProcessFnServiceRoleDefaultPolicy3AFEF0BF"
+          }
+        ],
+        "/SgafStack/ProcessFn/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ProcessFnD6C6B9D3"
+          }
+        ],
+        "/SgafStack/ProcessFn/LogRetention/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ProcessFnLogRetention24F7F016"
+          }
+        ],
+        "/SgafStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB"
+          }
+        ],
+        "/SgafStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB"
+          }
+        ],
+        "/SgafStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A"
+          }
+        ],
+        "/SgafStack/AggregateFn/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AggregateFnServiceRole7EA9162E"
+          }
+        ],
+        "/SgafStack/AggregateFn/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AggregateFnServiceRoleDefaultPolicy46AA5B4E"
+          }
+        ],
+        "/SgafStack/AggregateFn/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AggregateFnA8363BEA"
+          }
+        ],
+        "/SgafStack/AggregateFn/LogRetention/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AggregateFnLogRetention651CC757"
+          }
+        ],
+        "/SgafStack/SgafSuccess/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafSuccessE31EBE27"
+          }
+        ],
+        "/SgafStack/SgafSuccess/harshavardan.n2023@vitstudent.ac.in/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafSuccessharshavardann2023vitstudentacinE610754E"
+          }
+        ],
+        "/SgafStack/SgafFailure/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafFailure964BA0D0"
+          }
+        ],
+        "/SgafStack/SgafFailure/harshavardan.n2023@vitstudent.ac.in/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafFailureharshavardann2023vitstudentacin0EA106BA"
+          }
+        ],
+        "/SgafStack/SgafSfnLogs/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafSfnLogsD6AB0C51"
+          }
+        ],
+        "/SgafStack/SgafStateMachine/Role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafStateMachineRole56AF5401"
+          }
+        ],
+        "/SgafStack/SgafStateMachine/Role/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafStateMachineRoleDefaultPolicy140FF3B5"
+          }
+        ],
+        "/SgafStack/SgafStateMachine/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SgafStateMachineD52BB3C1"
+          }
+        ],
+        "/SgafStack/IngestFn/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "IngestFnServiceRoleCDCC94EA"
+          }
+        ],
+        "/SgafStack/IngestFn/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "IngestFnServiceRoleDefaultPolicy2D066896"
+          }
+        ],
+        "/SgafStack/IngestFn/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "IngestFnEE15D018"
+          }
+        ],
+        "/SgafStack/IngestFn/LogRetention/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "IngestFnLogRetentionFCF03FF5"
+          }
+        ],
+        "/SgafStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db834RoleB6FB88EC"
+          }
+        ],
+        "/SgafStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Role/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db834RoleDefaultPolicy2CF63D36"
+          }
+        ],
+        "/SgafStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db8347ECC3691"
+          }
+        ],
+        "/SgafStack/InputBucketName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "InputBucketName"
+          }
+        ],
+        "/SgafStack/OutputBucketName": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "OutputBucketName"
+          }
+        ],
+        "/SgafStack/StateMachineArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "StateMachineArn"
+          }
+        ],
+        "/SgafStack/SuccessTopicArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SuccessTopicArn"
+          }
+        ],
+        "/SgafStack/FailureTopicArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FailureTopicArn"
+          }
+        ],
+        "/SgafStack/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/SgafStack/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/SgafStack/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "SgafStack"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    }
+  }
+}

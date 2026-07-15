@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGAF - Serverless Geospatial Analysis Framework</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 SGAF - Geospatial Analysis Framework</h1>
+            <p class="subtitle">Upload GeoJSON or GeoTIFF files for serverless processing</p>
+        </header>
+
+        <main>
+            <!-- Upload Section -->
+            <section class="card upload-section">
+                <h2>Upload File</h2>
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" accept=".geojson,.json,.tif,.tiff,.geotiff" style="display: none;">
+                    <div class="upload-content">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <p>Click to upload or drag and drop</p>
+                        <p class="file-types">GeoJSON, GeoTIFF (.geojson, .json, .tif, .tiff)</p>
+                    </div>
+                </div>
+                <div id="uploadStatus" class="status-message"></div>
+                <button id="uploadBtn" class="btn btn-primary" disabled>Upload</button>
+            </section>
+
+            <!-- Job Status Section -->
+            <section class="card status-section" id="statusSection" style="display: none;">
+                <h2>Job Status</h2>
+                <div id="jobStatus" class="job-status">
+                    <div class="status-item">
+                        <span class="label">Dataset ID:</span>
+                        <span id="datasetId" class="value">-</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">Status:</span>
+                        <span id="status" class="value status-badge">-</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">File Name:</span>
+                        <span id="fileName" class="value">-</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">Created:</span>
+                        <span id="createdAt" class="value">-</span>
+                    </div>
+                </div>
+                <button id="refreshBtn" class="btn btn-secondary">Refresh Status</button>
+            </section>
+
+            <!-- Results Section -->
+            <section class="card results-section" id="resultsSection" style="display: none;">
+                <h2>Analysis Results</h2>
+                <div id="results" class="results-content">
+                    <!-- Results will be populated here -->
+                </div>
+            </section>
+
+            <!-- Jobs List Section -->
+            <section class="card jobs-section">
+                <h2>Recent Jobs</h2>
+                <button id="refreshJobsBtn" class="btn btn-secondary">Refresh List</button>
+                <div id="jobsList" class="jobs-list">
+                    <p class="loading">Loading jobs...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by AWS Serverless Services | Free Tier Compatible</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
